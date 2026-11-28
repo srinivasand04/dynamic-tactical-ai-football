@@ -70,3 +70,7 @@ models/
 # per-row imputation test files (about 57 MB), rebuilt by: impute_offscreen.py bench
 outputs/impute/bench_*_players.csv.gz
 outputs/impute/bench_*_frames.csv
+
+# Coach Lab: static site build (scripts/build_site.py) and live-mode runs
+site/
+viewer/data/coach_lab/live_*.json

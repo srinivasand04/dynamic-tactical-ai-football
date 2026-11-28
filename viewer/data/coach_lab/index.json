@@ -1,0 +1,133 @@
+{
+ "moments": [
+  {
+   "id": "J03WOH_1589_16210",
+   "file": "J03WOH_1589_16210.json",
+   "label": "Fortuna D\u00fcsseldorf v SSV Jahn Regensburg, 27:01: Fortuna D\u00fcsseldorf on the ball",
+   "players": [
+    "Klaus",
+    "Hendrix",
+    "Kownacki"
+   ],
+   "moves": 60,
+   "seeds": 10,
+   "goal_no_change": 0.0,
+   "att_team": "Fortuna D\u00fcsseldorf",
+   "confirmed": 30,
+   "best": "Kownacki 10.0 m back-right"
+  },
+  {
+   "id": "J03WOH_2451_25105",
+   "file": "J03WOH_2451_25105.json",
+   "label": "Fortuna D\u00fcsseldorf v SSV Jahn Regensburg, 41:50: Fortuna D\u00fcsseldorf on the ball",
+   "players": [
+    "Ginczek",
+    "Klaus",
+    "Kownacki"
+   ],
+   "moves": 60,
+   "seeds": 10,
+   "goal_no_change": 0.3,
+   "att_team": "Fortuna D\u00fcsseldorf",
+   "confirmed": 30,
+   "best": "Kownacki 5.0 m right"
+  },
+  {
+   "id": "J03WOY_10_1475",
+   "file": "J03WOY_10_1475.json",
+   "label": "Fortuna D\u00fcsseldorf v F.C. Hansa Rostock, 2:27: Fortuna D\u00fcsseldorf on the ball",
+   "players": [
+    "Sobottka",
+    "Kownacki",
+    "Karbownik"
+   ],
+   "moves": 60,
+   "seeds": 10,
+   "goal_no_change": 0.0,
+   "att_team": "Fortuna D\u00fcsseldorf",
+   "confirmed": 30,
+   "best": "Sobottka 5.4 m back"
+  },
+  {
+   "id": "J03WOY_2938_29960",
+   "file": "J03WOY_2938_29960.json",
+   "label": "Fortuna D\u00fcsseldorf v F.C. Hansa Rostock, 48:51: F.C. Hansa Rostock on the ball",
+   "players": [
+    "Breier",
+    "Pr\u00f6ger",
+    "Verhoek"
+   ],
+   "moves": 60,
+   "seeds": 10,
+   "goal_no_change": 0.1,
+   "att_team": "F.C. Hansa Rostock",
+   "confirmed": 30,
+   "best": "Verhoek 10.0 m forward"
+  },
+  {
+   "id": "J03WQQ_1482_15450",
+   "file": "J03WQQ_1482_15450.json",
+   "label": "Fortuna D\u00fcsseldorf v FC St. Pauli, 25:45: Fortuna D\u00fcsseldorf on the ball",
+   "players": [
+    "Hennings",
+    "Peterson",
+    "Iyoha"
+   ],
+   "moves": 54,
+   "seeds": 10,
+   "goal_no_change": 0.0,
+   "att_team": "Fortuna D\u00fcsseldorf",
+   "confirmed": 30,
+   "best": "Iyoha 5.0 m forward"
+  },
+  {
+   "id": "J03WQQ_3044_31605",
+   "file": "J03WQQ_3044_31605.json",
+   "label": "Fortuna D\u00fcsseldorf v FC St. Pauli, 51:32: FC St. Pauli on the ball",
+   "players": [
+    "Daschner",
+    "Saliakas",
+    "Paqarada"
+   ],
+   "moves": 60,
+   "seeds": 10,
+   "goal_no_change": 0.0,
+   "att_team": "FC St. Pauli",
+   "confirmed": 30,
+   "best": "Saliakas 10.0 m left"
+  },
+  {
+   "id": "J03WR9_1706_17660",
+   "file": "J03WR9_1706_17660.json",
+   "label": "Fortuna D\u00fcsseldorf v 1. FC Kaiserslautern, 29:26: Fortuna D\u00fcsseldorf on the ball",
+   "players": [
+    "Kownacki",
+    "Hennings",
+    "Iyoha"
+   ],
+   "moves": 60,
+   "seeds": 10,
+   "goal_no_change": 0.0,
+   "att_team": "Fortuna D\u00fcsseldorf",
+   "confirmed": 30,
+   "best": "Hennings 5.0 m left"
+  },
+  {
+   "id": "J03WR9_2070_20825",
+   "file": "J03WR9_2070_20825.json",
+   "label": "Fortuna D\u00fcsseldorf v 1. FC Kaiserslautern, 34:42: Fortuna D\u00fcsseldorf on the ball",
+   "players": [
+    "Karbownik",
+    "Peterson",
+    "Klarer"
+   ],
+   "moves": 52,
+   "seeds": 10,
+   "goal_no_change": 0.0,
+   "att_team": "Fortuna D\u00fcsseldorf",
+   "confirmed": 30,
+   "best": "Karbownik 10.0 m right"
+  }
+ ],
+ "made": "2026-11-28 23:26"
+}

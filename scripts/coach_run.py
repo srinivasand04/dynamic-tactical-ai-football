@@ -36,7 +36,7 @@ OUT = os.path.join(ROOT, "outputs", "coach_run")
 VIEW = os.path.join(ROOT, "viewer", "data", "coach_run.json")
 L, W, FPS = WI.L, WI.W, WI.FPS
 ARRIVE_M, MAX_RUN_S, ZONE_M = 2.5, 5.0, 5.0
-_R = {"slot": None, "to": None, "pass": True, "brains": []}               # this process's instruction
+_R = {"slot": None, "to": None, "pass": True, "delay": 0.0, "brains": []}               # this process's instruction
 
 
 # ---------------------------------------------------------------- the instruction, inside the team brain
@@ -50,7 +50,7 @@ def _patch():
 
     def init_run(self, *a, **k):
         init(self, *a, **k)
-        self.run_k, self.run_state, self.run_t = None, "off", 0
+        self.run_k, self.run_state, self.run_t, self.run_delay = None, "off", 0, 0.0
         self.run_log = {"arrive_s": np.nan, "pass_s": np.nan, "pass_from": None, "end_s": np.nan, "end_why": ""}
         _R["brains"].append(self)
 
@@ -66,12 +66,16 @@ def _patch():
         ours = o["ball_owned_team"] == side_id
         lost = o["ball_owned_team"] == 1 - side_id
         to = self.run_to
-        if self.run_state in ("run", "zone") and (lost or o["game_mode"] != 0):
+        if self.run_state in ("wait", "run", "zone") and (lost or o["game_mode"] != 0):
             self.run_state = "off"
             self.run_log.update(end_s=t, end_why="ball lost" if lost else "stoppage")
+        if self.run_state == "wait":                                      # timing: the run starts after run_delay s
+            if t < self.run_delay:
+                return act(self, o, own, opp, ball, own_abs)
+            self.run_state = "run"
         if self.run_state == "run":
             d = float(np.hypot(*(own[k] - to)))
-            if d < ARRIVE_M or t >= MAX_RUN_S:
+            if d < ARRIVE_M or t - self.run_delay >= MAX_RUN_S:
                 self.run_state = "zone"
                 self.run_log["arrive_s"] = t
         if self.targets is None:
@@ -112,7 +116,8 @@ def play(seg, start_s, scen, seed, seconds, models):
         init(self, *a, **k)
         s = _R["slot"]
         if scen == "run" and s is not None and (self.side == "left") == (s < 11):
-            self.run_k, self.run_state = s % 11, "run"
+            self.run_k, self.run_state = s % 11, ("wait" if _R.get("delay", 0) > 0 else "run")
+            self.run_delay = float(_R.get("delay", 0) or 0)
             self.run_to = np.asarray(_R["to"], float)
             self.run_pass = _R["pass"]
     team_agent.Brain.__init__ = init_on
